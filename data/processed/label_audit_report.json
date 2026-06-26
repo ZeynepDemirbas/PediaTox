@@ -1,0 +1,311 @@
+{
+  "audit_parameters": {
+    "min_confidence": 0.5,
+    "min_margin": 0.3
+  },
+  "original_distribution": {
+    "total": 820,
+    "toxic": 735,
+    "non_toxic": 85
+  },
+  "clean_distribution": {
+    "total": 820,
+    "toxic": 706,
+    "non_toxic": 114
+  },
+  "changed_labels": [
+    {
+      "drug_name": "PRALIDOXIME CHLORIDE",
+      "smiles": "C[n+]1ccccc1C=NO.[Cl-]",
+      "old_label": 1,
+      "new_label": 0,
+      "negative_score": 0.25,
+      "positive_score": 0.0,
+      "margin": 0.25,
+      "reason": "Margin 0.25 < 0.3"
+    },
+    {
+      "drug_name": "SACITUZUMAB GOVITECAN",
+      "smiles": "CCc1c2c(nc3ccc(O)cc13)-c1cc3c(c(=O)n1C2)COC(=O)C3(CC)OC(=O)OCc1ccc(NC(=O)C(CCCCN)NC(=O)COCC(=O)NCCOCCOCCOCCOCCOCCOCCOCCOCCn2cc(CNC(=O)C3CCC(CN4C(=O)CC(SCC(N)C(=O)O)C4=O)CC3)nn2)cc1",
+      "old_label": 1,
+      "new_label": 0,
+      "negative_score": 1.0,
+      "positive_score": 1.0,
+      "margin": 0.0,
+      "reason": "Margin 0.00 < 0.3"
+    },
+    {
+      "drug_name": "SUCROFERRIC OXYHYDROXIDE",
+      "smiles": "O.O.O.OCC1OC(OC2(CO)OC(CO)C(O)C2O)C(O)C(O)C1O.[Fe+3].[Fe+3].[Fe+3].[Fe+3].[Fe+3].[Na+].[Na+].[O-2].[O-2].[O-2].[O-2].[O-2].[O-2].[O-2].[O-2].[OH-]",
+      "old_label": 1,
+      "new_label": 0,
+      "negative_score": 1.0,
+      "positive_score": 1.0,
+      "margin": 0.0,
+      "reason": "Margin 0.00 < 0.3"
+    },
+    {
+      "drug_name": "LASMIDITAN",
+      "smiles": "CN1CCC(C(=O)c2cccc(NC(=O)c3c(F)cc(F)cc3F)n2)CC1",
+      "old_label": 1,
+      "new_label": 0,
+      "negative_score": 0.25,
+      "positive_score": 0.0,
+      "margin": 0.25,
+      "reason": "Margin 0.25 < 0.3"
+    },
+    {
+      "drug_name": "AZTREONAM",
+      "smiles": "CC1C(NC(=O)C(=NOC(C)(C)C(=O)O)c2csc(N)n2)C(=O)N1S(=O)(=O)O",
+      "old_label": 1,
+      "new_label": 0,
+      "negative_score": 0.286,
+      "positive_score": 0.0,
+      "margin": 0.286,
+      "reason": "Margin 0.29 < 0.3"
+    },
+    {
+      "drug_name": "BESIFLOXACIN",
+      "smiles": "NC1CCCCN(c2c(F)cc3c(=O)c(C(=O)O)cn(C4CC4)c3c2Cl)C1",
+      "old_label": 1,
+      "new_label": 0,
+      "negative_score": 0.4,
+      "positive_score": 0.2,
+      "margin": 0.2,
+      "reason": "Margin 0.20 < 0.3"
+    },
+    {
+      "drug_name": "DAPSONE",
+      "smiles": "Nc1ccc(S(=O)(=O)c2ccc(N)cc2)cc1",
+      "old_label": 1,
+      "new_label": 0,
+      "negative_score": 0.25,
+      "positive_score": 0.0,
+      "margin": 0.25,
+      "reason": "Margin 0.25 < 0.3"
+    },
+    {
+      "drug_name": "APIXABAN",
+      "smiles": "COc1ccc(-n2nc(C(N)=O)c3c2C(=O)N(c2ccc(N4CCCCC4=O)cc2)CC3)cc1",
+      "old_label": 1,
+      "new_label": 0,
+      "negative_score": 0.5,
+      "positive_score": 0.5,
+      "margin": 0.0,
+      "reason": "Margin 0.00 < 0.3"
+    },
+    {
+      "drug_name": "NYSTATIN",
+      "smiles": "CC1C=CC=CCCC=CC=CC=CC=CC(OC2OC(C)C(O)C(N)C2O)CC2OC(O)(CC(O)C(O)CCC(O)CC(O)CC(O)CC(=O)OC(C)C(C)C1O)CC(O)C2C(=O)O",
+      "old_label": 1,
+      "new_label": 0,
+      "negative_score": 0.5,
+      "positive_score": 0.5,
+      "margin": 0.0,
+      "reason": "Margin 0.00 < 0.3"
+    },
+    {
+      "drug_name": "ABACAVIR SULFATE",
+      "smiles": "Nc1nc(NC2CC2)c2ncn(C3C=CC(CO)C3)c2n1.Nc1nc(NC2CC2)c2ncn(C3C=CC(CO)C3)c2n1.O=S(=O)(O)O",
+      "old_label": 1,
+      "new_label": 0,
+      "negative_score": 0.2,
+      "positive_score": 0.0,
+      "margin": 0.2,
+      "reason": "Margin 0.20 < 0.3"
+    },
+    {
+      "drug_name": "ZIDOVUDINE",
+      "smiles": "Cc1cn(C2CC(N=[N+]=[N-])C(CO)O2)c(=O)[nH]c1=O",
+      "old_label": 1,
+      "new_label": 0,
+      "negative_score": 0.25,
+      "positive_score": 0.0,
+      "margin": 0.25,
+      "reason": "Margin 0.25 < 0.3"
+    },
+    {
+      "drug_name": "METOCLOPRAMIDE",
+      "smiles": "CCN(CC)CCNC(=O)c1cc(Cl)c(N)cc1OC",
+      "old_label": 1,
+      "new_label": 0,
+      "negative_score": 0.25,
+      "positive_score": 0.0,
+      "margin": 0.25,
+      "reason": "Margin 0.25 < 0.3"
+    },
+    {
+      "drug_name": "DEFIBROTIDE SODIUM",
+      "smiles": "CC(C)c1cc(-c2n[nH]c(=O)n2-c2ccc3c(ccn3C)c2)c(O)cc1OP(=O)(O)O",
+      "old_label": 1,
+      "new_label": 0,
+      "negative_score": 0.75,
+      "positive_score": 0.5,
+      "margin": 0.25,
+      "reason": "Margin 0.25 < 0.3"
+    },
+    {
+      "drug_name": "NAFARELIN ACETATE",
+      "smiles": "CC(=O)O.CC(C)CC(NC(=O)C(Cc1ccc2ccccc2c1)NC(=O)C(Cc1ccc(O)cc1)NC(=O)C(CO)NC(=O)C(Cc1c[nH]c2ccccc12)NC(=O)C(Cc1cnc[nH]1)NC(=O)C1CCC(=O)N1)C(=O)NC(CCCN=C(N)N)C(=O)N1CCCC1C(=O)NCC(N)=O",
+      "old_label": 1,
+      "new_label": 0,
+      "negative_score": 0.167,
+      "positive_score": 0.0,
+      "margin": 0.167,
+      "reason": "Margin 0.17 < 0.3"
+    },
+    {
+      "drug_name": "TRAMETINIB",
+      "smiles": "CC(=O)Nc1cccc(-n2c(=O)n(C3CC3)c(=O)c3c(Nc4ccc(I)cc4F)n(C)c(=O)c(C)c32)c1",
+      "old_label": 1,
+      "new_label": 0,
+      "negative_score": 0.385,
+      "positive_score": 0.154,
+      "margin": 0.231,
+      "reason": "Margin 0.23 < 0.3"
+    },
+    {
+      "drug_name": "IMATINIB MESYLATE",
+      "smiles": "CS(=O)(=O)O.Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(-c2cccnc2)n1",
+      "old_label": 1,
+      "new_label": 0,
+      "negative_score": 0.25,
+      "positive_score": 0.0,
+      "margin": 0.25,
+      "reason": "Margin 0.25 < 0.3"
+    },
+    {
+      "drug_name": "DROSPIRENONE",
+      "smiles": "CC12CCC(=O)C=C1C1CC1C1C2CCC2(C)C1C1CC1C21CCC(=O)O1",
+      "old_label": 1,
+      "new_label": 0,
+      "negative_score": 0.5,
+      "positive_score": 0.5,
+      "margin": 0.0,
+      "reason": "Margin 0.00 < 0.3"
+    },
+    {
+      "drug_name": "ELTROMBOPAG",
+      "smiles": "Cc1ccc(-n2[nH]c(C)c(N=Nc3cccc(-c4cccc(C(=O)O)c4)c3O)c2=O)cc1C",
+      "old_label": 1,
+      "new_label": 0,
+      "negative_score": 0.333,
+      "positive_score": 0.333,
+      "margin": 0.0,
+      "reason": "Margin 0.00 < 0.3"
+    },
+    {
+      "drug_name": "LORAZEPAM",
+      "smiles": "O=C1Nc2ccc(Cl)cc2C(c2ccccc2Cl)=NC1O",
+      "old_label": 1,
+      "new_label": 0,
+      "negative_score": 0.2,
+      "positive_score": 0.0,
+      "margin": 0.2,
+      "reason": "Margin 0.20 < 0.3"
+    },
+    {
+      "drug_name": "ASENAPINE MALEATE",
+      "smiles": "CN1CC2c3ccccc3Oc3ccc(Cl)cc3C2C1.O=C(O)C=CC(=O)O",
+      "old_label": 1,
+      "new_label": 0,
+      "negative_score": 0.2,
+      "positive_score": 0.0,
+      "margin": 0.2,
+      "reason": "Margin 0.20 < 0.3"
+    },
+    {
+      "drug_name": "SUFENTANIL CITRATE",
+      "smiles": "CCC(=O)N(c1ccccc1)C1(COC)CCN(CCc2cccs2)CC1.O=C(O)CC(O)(CC(=O)O)C(=O)O",
+      "old_label": 1,
+      "new_label": 0,
+      "negative_score": 0.25,
+      "positive_score": 0.0,
+      "margin": 0.25,
+      "reason": "Margin 0.25 < 0.3"
+    },
+    {
+      "drug_name": "FOSAPREPITANT",
+      "smiles": "CC(OC1OCCN(Cc2nn(P(=O)(O)O)c(=O)[nH]2)C1c1ccc(F)cc1)c1cc(C(F)(F)F)cc(C(F)(F)F)c1",
+      "old_label": 1,
+      "new_label": 0,
+      "negative_score": 0.231,
+      "positive_score": 0.0,
+      "margin": 0.231,
+      "reason": "Margin 0.23 < 0.3"
+    },
+    {
+      "drug_name": "BROMFENAC OPHTHALMIC SOLUTION 0.09%",
+      "smiles": "Nc1c(CC(=O)[O-])cccc1C(=O)c1ccc(Br)cc1.[Na+]",
+      "old_label": 1,
+      "new_label": 0,
+      "negative_score": 0.5,
+      "positive_score": 0.5,
+      "margin": 0.0,
+      "reason": "Margin 0.00 < 0.3"
+    },
+    {
+      "drug_name": "LUBIPROSTONE",
+      "smiles": "CCCCC(F)(F)C1(O)CCC2C(CC(=O)C2CCCCCCC(=O)O)O1",
+      "old_label": 1,
+      "new_label": 0,
+      "negative_score": 0.75,
+      "positive_score": 0.5,
+      "margin": 0.25,
+      "reason": "Margin 0.25 < 0.3"
+    },
+    {
+      "drug_name": "LEFLUNOMIDE",
+      "smiles": "Cc1oncc1C(=O)Nc1ccc(C(F)(F)F)cc1",
+      "old_label": 1,
+      "new_label": 0,
+      "negative_score": 0.5,
+      "positive_score": 0.5,
+      "margin": 0.0,
+      "reason": "Margin 0.00 < 0.3"
+    },
+    {
+      "drug_name": "BROMOCRIPTINE MESYLATE",
+      "smiles": "CC(C)CC1C(=O)N2CCCC2C2(O)OC(NC(=O)C3C=C4c5cccc6[nH]c(Br)c(c56)CC4N(C)C3)(C(C)C)C(=O)N12.CS(=O)(=O)O",
+      "old_label": 1,
+      "new_label": 0,
+      "negative_score": 0.333,
+      "positive_score": 0.333,
+      "margin": 0.0,
+      "reason": "Margin 0.00 < 0.3"
+    },
+    {
+      "drug_name": "NIFURTIMOX",
+      "smiles": "CC1CS(=O)(=O)CCN1N=Cc1ccc([N+](=O)[O-])o1",
+      "old_label": 1,
+      "new_label": 0,
+      "negative_score": 0.333,
+      "positive_score": 0.333,
+      "margin": 0.0,
+      "reason": "Margin 0.00 < 0.3"
+    },
+    {
+      "drug_name": "REMDESIVIR",
+      "smiles": "CCC(CC)COC(=O)C(C)NP(=O)(OCC1OC(C#N)(c2ccc3c(N)ncnn23)C(O)C1O)Oc1ccccc1",
+      "old_label": 1,
+      "new_label": 0,
+      "negative_score": 0.125,
+      "positive_score": 0.0,
+      "margin": 0.125,
+      "reason": "Margin 0.12 < 0.3"
+    },
+    {
+      "drug_name": "DASIGLUCAGON",
+      "smiles": "CC(C)CC(NC(=O)C(Cc1c[nH]c2ccccc12)NC(=O)C(CCCCN)NC(=O)C(NC(=O)C(Cc1ccccc1)NC(=O)C(CCC(=O)O)NC(=O)C(CCC(=O)O)NC(=O)C(C)NC(=O)C(CCCNC(=N)N)NC(=O)C(C)NC(=O)C(C)(C)NC(=O)C(CC(=O)O)NC(=O)C(CC(C)C)NC(=O)C(Cc1ccc(O)cc1)NC(=O)C(CCCCN)NC(=O)C(CO)NC(=O)C(Cc1ccc(O)cc1)NC(=O)C(CC(=O)O)NC(=O)C(CO)NC(=O)C(NC(=O)C(Cc1ccccc1)NC(=O)C(NC(=O)CNC(=O)C(CCC(N)=O)NC(=O)C(CO)NC(=O)C(N)Cc1c[nH]cn1)C(C)O)C(C)O)C(C)C)C(=O)NC(CCC(=O)O)C(=O)NC(CO)C(=O)NC(C(=O)O)C(C)O",
+      "old_label": 1,
+      "new_label": 0,
+      "negative_score": 0.2,
+      "positive_score": 0.0,
+      "margin": 0.2,
+      "reason": "Margin 0.20 < 0.3"
+    }
+  ],
+  "n_ambiguous_low_margin": 110,
+  "n_single_sentence": 277,
+  "timestamp": "2026-02-09T22:31:48.926642"
+}
